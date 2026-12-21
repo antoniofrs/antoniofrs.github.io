@@ -133,12 +133,11 @@
           <div class="job-title">Full-Stack Developer / DevOps Specialist</div>
           <div class="job-date">Jan 2024 – Present</div>
         </div>
-        <div class="job-client">Client: <span class="omitted">omitted</span> · International, US / Canada / Europe</div>
+        <div class="job-client">Client: <span class="omitted">omitted</span> · International</div>
         <dl class="ref">
           <dt>Assignment</dt>
           <dd>Software consulting for development, delivery and DevOps of an international microservice platform on
-            Kubernetes, used by call-center operators and technicians to manage <b>warranties</b> and purchase
-            <b>products and spare parts</b>.</dd>
+            Kubernetes supporting <b>customer-service and after-sales operations</b>.</dd>
           <dt>Role</dt>
           <dd>End-to-end responsibility for implementation, testing, deployment and defined operational support of
             backend services and internal applications, within the existing platform architecture.</dd>
@@ -157,11 +156,9 @@
           <li>Built <b>CI/CD pipelines on CircleCI</b> for build, test, release and deployment with <b>Helm-based
             rollback</b>; documented deployment, rollback and configuration procedures.</li>
           <li>Modelled <b>AWS</b> infrastructure with <b>Terraform</b>; set up monitoring, dashboards and alerting in
-            <b>Datadog</b>; production support with <b>very short reaction times</b> (impact across <b>two continents</b>).</li>
-          <li><b>Incident example:</b> log alerts reported a failing REST call; the analysis revealed a suspicious pod
-            restart pointing to a faulty release. Restored production by re-running the last known-safe pipeline, then
-            <b>proactively</b> addressed the missing fault tolerance by introducing <b>idempotency and retry logic</b>
-            to prevent the issue from recurring.</li>
+            <b>Datadog</b>; production support with <b>very short reaction times</b>.</li>
+          <li>Handled <b>production incidents end-to-end</b>: root-cause analysis through logs and monitoring, fast
+            recovery via pipeline rollback, and follow-up hardening (<b>idempotency, retry logic</b>).</li>
         </ul>
         <div class="stack">
           <span>Python</span><span>FastAPI</span><span>Pydantic</span><span>SQLAlchemy</span><span>pytest</span><span>Testcontainers</span><span>React</span><span>TypeScript</span><span>Kotlin</span><span>Ktor</span>
@@ -221,7 +218,7 @@
           <li>Fully involved in the <b>design, development and monitoring</b> of the platform's services, from technical
             analysis to production, contributing to and documenting technical decisions.</li>
           <li>Developed and maintained backend services with end-to-end responsibility for the <b>payment flow</b>
-            and the <b>integration of external providers</b> via REST APIs: <b>PayPal</b>, <b>Stripe</b> and <b>Axerve</b>.</li>
+            and the <b>integration of external providers</b> via REST APIs with <b>multiple payment service providers</b>.</li>
           <li>Evolved the platform towards an <b>asynchronous, event-driven architecture</b> with <b>RabbitMQ</b>:
             reviewed existing flows and implemented asynchronous communication to improve decoupling and reliability.</li>
           <li>Designed data models and integrations with <b>MongoDB</b> and <b>Redis</b>.</li>
@@ -231,10 +228,8 @@
             <b>SonarQube</b> quality gates and documented <b>pull-request code reviews</b>.</li>
           <li>Set up <b>centralised logging with Graylog</b> (structured logs, streams, alerts) and supported
             production troubleshooting and incident resolution.</li>
-          <li><b>Incident example:</b> on a peak sales day, an excessive load of payment requests caused a service
-            restart, resulting in <b>corrupted orders</b>. Using <b>Graylog</b>, identified and repaired the corrupted
-            orders, then introduced an <b>intermediate buffer on RabbitMQ</b> that converted the synchronous calls into <b>asynchronous</b> ones,
-            preventing the issue from recurring.</li>
+          <li>Improved the <b>resilience of the payment flow under peak load</b> by introducing a <b>RabbitMQ buffer</b>
+            that turned synchronous calls into <b>asynchronous processing</b>.</li>
         </ul>
         <div class="stack">
           <span>Java</span><span>Spring Boot</span><span>RabbitMQ</span><span>MongoDB</span><span>Redis</span>
@@ -258,8 +253,7 @@
         <ul class="act">
           <li>Developed an <b>anomaly-detection model</b> in <b>Python</b> with <b>PyTorch</b> to identify fraudulent
             electronic transactions.</li>
-          <li>Cleaned and prepared transaction data with <b>pandas</b> and <b>NumPy</b>, using a reference database of
-            <b>European cities</b> stored in <b>MongoDB</b>.</li>
+          <li>Cleaned and prepared transactional data with <b>pandas</b> and <b>NumPy</b>, with <b>MongoDB</b> as data store.</li>
           <li>Used <b>Redis</b> for general-purpose caching.</li>
           <li>Containerised the data-processing and model components with <b>Docker</b> and deployed them on <b>Kubernetes</b>
             through <b>Azure DevOps</b> CI/CD pipelines.</li>
