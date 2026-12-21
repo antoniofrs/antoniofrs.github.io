@@ -1,8 +1,6 @@
 # Antonio Frisenda – Curriculum Vitae
 
-Online CV of a **Senior Full-Stack & DevOps Engineer**, focused on **Kotlin / Ktor** backends,
-**Next.js / React / TypeScript** frontends and the full delivery path: **Kubernetes**, **Helm**,
-**CI/CD**, **AWS** and **Terraform**.
+Online CV of a **Senior Full-Stack & DevOps Engineer**.
 
 **View it here:** https://antoniofrs.github.io
 
